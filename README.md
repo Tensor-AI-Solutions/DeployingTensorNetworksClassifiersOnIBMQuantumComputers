@@ -3,7 +3,7 @@
 
 Repository for the paper *“Deploying Tensor Network classifiers on IBM
 quantum computers”*.We developped, for standard Quantum Machine Learning (QML) applications,
-Quantum Tree Tensor Networks (QTTN), which are based on classical tensor networks <sup>1</sup>.
+Quantum Tree Tensor Networks (QTTN), which are based on classical tensor networks<sup>1</sup>.
 They offer many advantages over other commonly used circuit architectures,
 including efficient classical simulability due to their equivalent
 tensor network representation, the absence of barren
@@ -12,7 +12,7 @@ decoherence<sup>4</sup> <sup>5</sup> <sup>6</sup>. Furthermore, the
 structures of the circuits allow for qubit-efficient
 arrangements<sup>4</sup> that trade physical qubits against circuit
 depth, allowing to address quantum problems that were
-previously beyond the reach of NISQ hardware limitations <sup>7</sup>.
+previously beyond the reach of NISQ hardware limitations<sup>7</sup>.
 Here are listed the trained quantum circuits for
 the MNIST dataset<sup>8</sup> and the FASHION-MNIST dataset<sup>9</sup>.
 In each dataset-folder are reported 10 subfolders, one for each class,
